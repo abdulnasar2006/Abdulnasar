@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio and Console",
+  "description": "A sophisticated developer portfolio featuring responsive bento grids, client inquiry management, project CRUD console, and customizable technical skill matrices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
